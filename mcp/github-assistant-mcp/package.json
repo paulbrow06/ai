@@ -1,0 +1,21 @@
+{
+  "name": "github-assistant-mcp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A small MCP server that searches GitHub, exposes repos as resources, and summarizes pull requests with Groq.",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "start:http": "node src/index.js --http",
+    "demo": "node demo/client.js",
+    "demo:raw": "node demo/raw-jsonrpc.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.25.1",
+    "groq-sdk": "0.37.0",
+    "zod": "3.25.76"
+  }
+}
