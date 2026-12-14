@@ -1,0 +1,17 @@
+{
+  "name": "filesystem-mcp",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Tiny MCP server: read, write, search, and summarize files in one folder.",
+  "scripts": {
+    "server": "node src/server.js",
+    "client": "node src/client.js",
+    "host": "node src/host.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.25.1",
+    "dotenv": "^18.0.10",
+    "groq-sdk": "^1.6.0",
+    "zod": "3.25.76"
+  }
+}

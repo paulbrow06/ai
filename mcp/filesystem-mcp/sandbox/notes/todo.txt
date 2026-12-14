@@ -1,0 +1,3 @@
+- read a file
+- search for a word
+- write a new note

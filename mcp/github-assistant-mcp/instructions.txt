@@ -1,5 +1,0 @@
-npm run demo       # stdio host: tools, resources, prompts, roots, sampling
-npm run demo:raw   # raw JSON-RPC lines
-npm start          # stdio server for Cursor / Claude Desktop
-npm run start:http # Streamable HTTP on 127.0.0.1:3000/mcp
-npx @modelcontextprotocol/inspector node src/index.js

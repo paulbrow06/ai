@@ -1,0 +1,17 @@
+{
+  "name": "employee-directory-assistant",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^0.3.40",
+    "@langchain/google-genai": "^0.2.4",
+    "@langchain/groq": "^0.2.1",
+    "dotenv": "^16.4.7",
+    "langchain": "^0.3.19",
+    "zod": "^3.24.2"
+  }
+}
