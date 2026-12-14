@@ -28,10 +28,10 @@ npm run server
 npx @modelcontextprotocol/inspector node src/server.js
 ```
 
-1. `list_files` — `{ "path": "notes" }`
-2. `read_file` — `{ "path": "notes/hello.txt" }`
-3. `search_files` — `{ "query": "sandbox" }`
-4. `write_file` — overwrites a file. Look at the tool annotations: this one is destructive.
+1. `list_files` - `{ "path": "notes" }`
+2. `read_file` - `{ "path": "notes/hello.txt" }`
+3. `search_files` - `{ "query": "sandbox" }`
+4. `write_file` - overwrites a file. Look at the tool annotations: this one is destructive.
 
 ```json
 { "path": "notes/hello.txt", "content": "hello from the inspector\n" }

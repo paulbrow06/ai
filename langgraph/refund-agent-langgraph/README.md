@@ -33,19 +33,23 @@ START -> understand -> lookupOrder -> decide -+-> issueRefund ------------+-> wr
 
 (If the order id is missing or the order is not found, the graph jumps straight to `writeReply`.)
 
-## LangGraph concepts used (all in `src/graph.js`)
+## LangGraph Concepts Used
 
-| State with a typed schema | `StateSchema` at the top |
-| Reducer (append instead of overwrite) | the `log` field |
-| Nodes | `understand`, `lookupOrder`, `decide`, `humanApproval`, `issueRefund`, `writeReply` |
-| Normal edges | `addEdge(...)` |
-| Conditional edges (routing) | `afterUnderstand`, `afterLookup`, `afterDecide` |
-| Tools | `src/tools.js`, called from the nodes |
-| Checkpointer and threads | `MemorySaver` and `thread_id` in `src/main.js` |
-| Human-in-the-loop | `interrupt()` in `humanApproval`, resumed with `Command({ resume })` |
-| Routing from inside a node | `Command({ goto, update })` |
-| Retries | `retryPolicy` on the nodes that can fail |
-| Streaming | `graph.stream(..., { streamMode: "updates" })` in `src/main.js` |
+All concepts are implemented in `src/graph.js`, unless otherwise specified.
+
+| **Concept**                           | **Implementation / Location**                                                       |
+| :------------------------------------ | :---------------------------------------------------------------------------------- |
+| State with a typed schema             | `StateSchema` at the top of `src/graph.js`                                          |
+| Reducer (append instead of overwrite) | The `log` field                                                                     |
+| Nodes                                 | `understand`, `lookupOrder`, `decide`, `humanApproval`, `issueRefund`, `writeReply` |
+| Normal edges                          | `addEdge(...)`                                                                      |
+| Conditional edges (routing)           | `afterUnderstand`, `afterLookup`, `afterDecide`                                     |
+| Tools                                 | `src/tools.js`, called from the nodes                                               |
+| Checkpointer and threads              | `MemorySaver` and `thread_id` in `src/main.js`                                      |
+| Human-in-the-loop                     | `interrupt()` in `humanApproval`, resumed with `Command({ resume })`                |
+| Routing from inside a node            | `Command({ goto, update })`                                                         |
+| Retries                               | `retryPolicy` on nodes that can fail                                                |
+| Streaming                             | `graph.stream(..., { streamMode: "updates" })` in `src/main.js`                     |
 
 ## Files
 
